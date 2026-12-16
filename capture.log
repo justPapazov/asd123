@@ -1,0 +1,2 @@
+{"cohort":"default","duration_s":26359,"event":"capture_session","health_bad_ms":0,"mode":"LegacyMonitor","native_ms":15540941,"process_cpu_ms":13172484,"restarts":0,"takeovers":0,"ts":"2026-12-13T07:55:34.5929387Z","window":3328}
+{"cohort":"default","duration_s":20529,"event":"capture_session","health_bad_ms":583,"mode":"LegacyMonitor","native_ms":3856065,"process_cpu_ms":188921,"restarts":1,"takeovers":0,"ts":"2026-12-13T13:37:53.3178083Z","window":21120}
